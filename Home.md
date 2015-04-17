@@ -15,5 +15,8 @@ Ce modpack pour Minecraft 1.7.10 est purement orienté technologie, il dispose �
 - [Forestry](http://minecraft.curseforge.com/mc-mods/59751-forestry) : Mod créé par SirSengir il rajoute de l'agriculture dans Minecraft comme par exemple l’élevage d'abeilles, la culture d'arbres. Il ajoute aussi un système de sac à dos intelligent, un système de courrier. Il est compatible avec  Buildcraft, IndustrialCraft 2 et Railcraft.
 - [Mantle](http://minecraft.curseforge.com/mc-mods/74924-mantle) : Mod créé par mDiyo permettant le partage de code source entre mod (n'apporte rien en terme de jeux).
 - [MCA (Minecraft Comes Alive)](http://minecraft.curseforge.com/mc-mods/59693-mca) : Mod créé par WildBamaBoy ajoutant des PNJs. Le petit plus c'est que vous pourrez interagir avec eux (mariage, naissance). Ils ont un skin particulier, une humeur, un métier (vous pourrez les embaucher), un nom !
+- [MetallurgyCore](http://minecraft.curseforge.com/mc-mods/78640-metallurgy-core) : Mod créé par JeanGlassmaker est un Core utilisé par tous les mods Metallurgy (n'apporte rien en terme de jeux).
+- [Metallurgy](http://minecraft.curseforge.com/mc-mods/59641-metallurgy) : Mod créé par JeanGlassmaker axé sur la métallurgie. Il ajoute pas moins de 50 métaux, minerais et alliages. Vous pourrez créer des armes et outils avec ces métaux.
+- [MineFactoryReloaded](http://minecraft.curseforge.com/mc-mods/66672-minefactory-reloaded) : Mod créé par skyboy026 ajoutant de nombreuses fonctionnalités, considéré comme le jumeau de Thermal Expansion (à priori développé maintenant par TeamCoFH).
 
 [.....] A SUIVRE ....
